@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>İstanbul • 3 Gün — Premium Rehber</title>
+
+<style>
+@page { margin: 15mm; size: A4; }
+* { box-sizing: border-box; margin: 0; }
+
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background: #F8F6F3;
+    color: #4A4A4A;
+    line-height: 1.6;
+    padding: 30px;
+    max-width: 190mm;
+    margin: auto;
+}
+
+/* COVER */
+.cover {
+    background: linear-gradient(135deg, #EDE4E0, #D9D2C9);
+    padding: 70px 40px;
+    border-radius: 28px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+.cover h1 {
+    font-size: 38px;
+    font-weight: 300;
+    letter-spacing: 3px;
+}
+.cover p {
+    margin-top: 15px;
+    font-size: 15px;
+    letter-spacing: 1px;
+    color: #6E5B4B;
+}
+
+/* DAY BLOCK */
+.day {
+    background: rgba(255,255,255,0.9);
+    border-radius: 24px;
+    padding: 40px;
+    margin-bottom: 45px;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.05);
+    page-break-inside: avoid;
+}
+.day h2 {
+    font-size: 26px;
+    font-weight: 300;
+    color: #8B7355;
+    margin-bottom: 10px;
+}
+.section-note {
+    font-size: 15px;
+    color: #8B7355;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+}
+
+/* INFO */
+.info-box {
+    background: rgba(237,228,224,0.6);
+    border-left: 4px solid #D9D2C9;
+    padding: 20px;
+    border-radius: 18px;
+    margin: 30px 0;
+}
+
+/* SCHEDULE */
+.schedule {
+    display: grid;
+    grid-template-columns: 70px 1fr;
+    gap: 22px;
+}
+.time {
+    font-weight: 500;
+    color: #5C4033;
+}
+.place {
+    font-size: 15px;
+}
+.place small {
+    display: block;
+    margin-top: 6px;
+    color: #8B7355;
+    font-size: 13px;
+}
+.mosque-info {
+    font-size: 13px;
+    font-style: italic;
+    color: #6E5B4B;
+    margin-top: 4px;
+}
+.food {
+    display: inline-block;
+    margin-top: 8px;
+    font-size: 12px;
+    padding: 5px 10px;
+    background: #EDE4E0;
+    border-radius: 8px;
+    color: #5C4033;
+}
+.route {
+    font-size: 12px;
+    color: #6E5B4B;
+    margin-top: 6px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- COVER -->
+<div class="cover">
+    <h1>İSTANBUL<br>3 GÜN</h1>
+    <p>minimalist rota • premium edition<br>by Elizaveta Karahaliloğlu</p>
+</div>
+
+<!-- DAY 1 -->
+<div class="day">
+<h2>🕌 1. Gün • Eski İstanbul</h2>
+<div class="section-note">Sultanahmet → Karaköy → İstiklal</div>
+
+<div class="schedule">
+  <div class="time">09:00</div>
+  <div class="place">
+    Seven Hills Restaurant
+    <small>Ayasofya ve Boğaz manzaralı kahvaltı</small>
+    <div class="route">🚋 T1 Tramvay • Sultanahmet durağı</div>
+    <span class="food">kahvaltı • çatı</span>
+  </div>
+
+  <div class="time">10:30</div>
+  <div class="place">
+    Ayasofya
+    <div class="mosque-info">6. yüzyıl • Bizans mirası</div>
+    <div class="route">🚋 T1 Tramvay • Sultanahmet durağı</div>
+  </div>
+
+  <div class="time">10:30</div>
+  <div class="place">
+    Sultanahmet Camii
+    <div class="mosque-info">17. yüzyıl • 6 minare</div>
+    <div class="route">🚋 T1 Tramvay • Sultanahmet durağı</div>
+  </div>
+
+  <div class="time">12:00</div>
+  <div class="place">
+    Gülhane Parkı
+    <small>Topkapı Sarayı'nın eski bahçesi</small>
+    <div class="route">🚋 T1 Tramvay • Gülhane durağı</div>
+  </div>
+
+  <div class="time">13:00</div>
+  <div class="place">
+    Sirkeci / Galata Köprüsü
+    <small>Haliç ve şehir hattı</small>
+    <div class="route">🚋 T1 Tramvay • Sirkeci durağı</div>
+  </div>
+
+  <div class="time">14:00</div>
+  <div class="place">
+    Karaköy kahve molası
+    <small>Espressolab • Boğaz manzarası</small>
+    <div class="route">🚋 T1 Tramvay • Karaköy durağı</div>
+  </div>
+
+  <div class="time">15:30</div>
+  <div class="place">
+    Tünel → İstiklal
+    <small>Tarihi füniküler</small>
+    <div class="route">🚇 Tünel • Karaköy</div>
+  </div>
+
+  <div class="time">18:00</div>
+  <div class="place">
+    Midpoint • İstiklal
+    <small>Boğaz ve Avrupa yakası çatı manzaralı akşam yemeği</small>
+    <div class="route">🚇 M2 Metro • Taksim durağı</div>
+  </div>
+</div>
+</div>
+
+<!-- DAY 2 -->
+<div class="day">
+<h2>🌿 2. Gün • Asya Yakası İstanbul</h2>
+<div class="section-note">Kadıköy • Moda</div>
+
+<div class="schedule">
+  <div class="time">09:00</div>
+  <div class="place">
+    Vapur Karaköy → Kadıköy
+    <small>Şehrin ve Boğazın en güzel manzarası 🌊</small>
+    <div class="route">⛴ Karaköy iskelesi</div>
+  </div>
+
+  <div class="time">10:00</div>
+  <div class="place">
+    Kronotrop
+    <small>En iyi kahve ve kahvaltı. Öneri: yumurtalı kruvasan</small>
+    <div class="route">🚇 M4 Metro • Kadıköy</div>
+  </div>
+
+  <div class="time">11:00</div>
+  <div class="place">
+    Moda
+    <small>İstanbul’un en popüler mahallesi, gençlerin uğrak noktası</small>
+    <div class="route">🚋 Moda nostaljik tramvayı</div>
+  </div>
+
+  <div class="time">11:30</div>
+  <div class="place">
+    Poco Matcha
+    <small>Soğuk matcha önerilir: çilek veya mango-çilek</small>
+    <div class="route">🚋 Moda tramvayı • Moda durağı</div>
+  </div>
+
+  <div class="time">12:00</div>
+  <div class="place">
+    Bahariye Caddesi
+    <small>Kadıköy’ün ana caddesi, İstiklal’in Asya versiyonu</small>
+    <div class="route">🚇 M4 Metro • Kadıköy</div>
+  </div>
+
+  <div class="time">13:00</div>
+  <div class="place">
+    Walter’s Coffee Roastery
+    <small>Vintage estetik</small>
+    <div class="route">🚇 M4 Metro • Kadıköy</div>
+  </div>
+
+  <div class="time">14:00</div>
+  <div class="place">
+    Tellalzade Sokak
+    <small>Kayıp antika sokaklarında dolaşın</small>
+    <div class="route">🚇 M4 Metro • Kadıköy</div>
+  </div>
+
+  <div class="time">15:00</div>
+  <div class="place">
+    Moda Sahili
+    <small>Yerel halkın favori sahili, piknik ve dinlenme</small>
+    <div class="route">🚋 Moda tramvayı</div>
+  </div>
+
+  <div class="time">16:00</div>
+  <div class="place">
+    Moda İskelesi
+    <small>Küçük iskele, kafesi ve kütüphanesiyle ünlü</small>
+    <div class="route">🚋 Moda tramvayı • Moda</div>
+  </div>
+
+  <div class="time">17:00</div>
+  <div class="place">
+    Arada Blue City
+    <small>Minimalist tasarım ve tatlılar</small>
+    <div class="route">🚋 Moda tramvayı • Moda</div>
+  </div>
+</div>
+
+<div class="info-box">Opsiyonel • Kadıköy & Moda estetiği</div>
+</div>
+
+<!-- DAY 3 -->
+<div class="day">
+<h2>🌊 3. Gün • Balat ve Boğaz</h2>
+<div class="section-note">Balat • Ortaköy</div>
+
+<div class="schedule">
+  <div class="time">09:00</div>
+  <div class="place">
+    İlters • Balat
+    <small>Yerel kahvaltı</small>
+    <div class="route">🚋 T1 Tramvay • Balat durağı</div>
+  </div>
+
+  <div class="time">09:45</div>
+  <div class="place">
+    Balat’ta yürüyüş
+    <small>Renkli cepheler</small>
+    <div class="route">🚋 T1 Tramvay • Balat durağı</div>
+  </div>
+
+  <div class="time">10:30</div>
+  <div class="place">
+    Kiremit Caddesi
+    <small>En fotojenik sokak</small>
+    <div class="route">🚋 T1 Tramvay • Balat</div>
+  </div>
+
+  <div class="time">11:15</div>
+  <div class="place">
+    Velvet Cafe
+    <small>Vintage ve yumuşak ışık</small>
+    <div class="route">🚋 T1 Tramvay • Balat</div>
+  </div>
+
+  <div class="time">12:00</div>
+  <div class="place">
+    Ferruh Kethüda Camii
+    <small>Sakin ve küçük</small>
+    <div class="route">🚋 T1 Tramvay • Balat</div>
+  </div>
+
+  <div class="time">13:10</div>
+  <div class="place">
+    Vapur Eminönü → Ortaköy
+    <small>Boğaz boyunca manzara</small>
+    <div class="route">⛴ Eminönü iskelesi</div>
+  </div>
+
+  <div class="time">14:30</div>
+  <div class="place">
+    Ortaköy Camii
+    <small>Mimari ve köprü manzarası</small>
+    <div class="route">⛴ Ortaköy iskelesi</div>
+  </div>
+
+  <div class="time">15:30</div>
+  <div class="place">
+    Ortaköy Sahili
+    <small>Işık, rüzgar ve su</small>
+    <div class="route">⛴ Ortaköy iskelesi</div>
+  </div>
+
+  <div class="time">16:30</div>
+  <div class="place">
+    House Café Ortaköy
+    <small>Boğaz manzaralı kahve</small>
+    <div class="route">⛴ Ortaköy iskelesi</div>
+  </div>
+</div>
+
+<div class="info-box">Opsiyonel • Ortaköy ve Boğaz estetiği</div>
+</div>
+
+</body>
+</html>
